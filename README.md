@@ -1,40 +1,63 @@
-# Weather Fetch — API Fundamentals
+# Weather Dashboard — API Fetch & Async/Await
 
-Learn to fetch data from public APIs using JavaScript.
+Fetch live weather data from a public API and display it in a clean dashboard.
+
+## What You'll Learn
+
+- `fetch()` and `async/await` for API calls
+- Handling JSON responses
+- Loading states and error handling
+- User-triggered data fetching (search)
+- DOM updates from API data
+
+## Tech Stack
+
+- **HTML** — page structure
+- **CSS** — dashboard styling
+- **JavaScript** — API calls and DOM manipulation
 
 ## Getting Started
 
 ```bash
+# 1. Clone this repo
 git clone https://github.com/LoisBN/fpp-weather-fetch.git
 cd fpp-weather-fetch
+
+# 2. Open in your browser
+# Option A: Right-click index.html → Open With → your browser
+# Option B: Use the Live Server extension in VS Code (click "Go Live")
 ```
 
-Open `index.html` in your browser or run `node fetch-practice.js`.
-
-## Your Tasks
-
-1. Complete the `fetchWeather` function to call the weather API
-2. Parse the JSON response and extract temperature, condition, and location data
-3. Add error handling for failed requests using `.catch()`
-4. Build a simple weather card in the HTML page to display results
-5. Add Enter key support to the search input
+No `npm install` needed — this is a pure HTML/CSS/JS project!
 
 ## Project Structure
 
 ```
-.
-├── index.html          # HTML page with search UI
-├── fetch-practice.js   # Main API fetching logic (TODO)
-├── weather-ui.js       # DOM manipulation and event handlers (TODO)
-├── style.css           # Styling for the weather card
-└── README.md           # This file
+fpp-weather-fetch/
+├── index.html         ← Dashboard layout
+├── style.css          ← Dashboard styles
+├── fetch-practice.js  ← API fetch functions (edit this!)
+└── weather-ui.js      ← DOM update functions (edit this!)
 ```
+
+## Your Exercise Tasks
+
+See the exercise instructions on the course platform. The short version:
+
+1. Clone and open the project in your browser
+2. Write an async fetch function for the weather API
+3. Display temperature, conditions, and city name
+4. Add loading and error states
+5. Add a city search input
 
 ## Hints
 
-- The weather API endpoint is: `https://wttr.in/{city}?format=j1`
-- Use the `fetch()` function and `.json()` to parse the response
-- The response data is nested; explore the structure in the browser console
-- Use `document.getElementById()` to get DOM elements and `innerHTML` to update them
+- Free weather API: `https://wttr.in/London?format=j1`
+- Always `console.log` the response first to see the data shape
+- Wrap fetch in `try/catch` for error handling
+- Show "Loading..." before fetch, clear it after
+- Use `event.preventDefault()` on form submit to prevent page reload
 
-Built for [AI Code Academy](https://aicode-academy.com)
+---
+
+Built for [AI Code Academy](https://aicode-academy.com) — From Prompt to Production course.
