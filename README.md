@@ -4,8 +4,11 @@ Fetch live weather data from a free API and display it. Handle loading, success,
 
 ## Quick Start
 
+**1. Fork this repo** — Click the **Fork** button at the top right of this page.
+
+**2. Clone your fork:**
 ```bash
-git clone https://github.com/LoisBN/fpp-weather-fetch.git
+git clone https://github.com/YOUR-GITHUB-USERNAME/fpp-weather-fetch.git
 cd fpp-weather-fetch
 ```
 
